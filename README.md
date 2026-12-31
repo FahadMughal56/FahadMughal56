@@ -14,17 +14,15 @@ I am a Web Scraping and Data Pipeline Engineer from Pakistan. I take messy websi
 - **[Hospital Jobs API](https://hospitaljobsapi.com)**: my own product. It collects jobs from 100+ US hospital career pages every day and serves them as clean JSON.
 - **Freelance**: I build custom scrapers for clients on Upwork.
 
-## Projects
+## Featured project
 
-| Project | What it does | Built with |
-|---|---|---|
-| [Hospital Jobs API](https://hospitaljobsapi.com) ([docs](https://hospitaljobsapi.com/docs/)) | Fresh US hospital jobs in one REST API | Django, DRF, Scrapy, PostgreSQL |
-| [hcaptcha-vision-solver](https://github.com/FahadMughal56/hcaptcha-vision-solver) | Research project that tests how well vision AI models read image challenges | Python, Camoufox, Ollama, Claude API |
-| [US court records](https://www.fahadthecoder.com/us-court-records.html) | Court and property records from many states in one format | Python, Scrapy |
-| [Goodreads books](https://www.fahadthecoder.com/goodreads-books.html) | 5 million book records | Python, Scrapy |
-| [PDF data extraction](https://www.fahadthecoder.com/pdf-data-extraction.html) | Turns scanned PDFs into structured data | OCR, AI |
+### [hcaptcha-vision-solver](https://github.com/FahadMughal56/hcaptcha-vision-solver)
 
-Most of my work is private because it belongs to clients. You can see more examples on [my website](https://fahadthecoder.com).
+A research project that tests how well vision AI models can read image challenges. It works with a free local model or the Claude API, and it comes with benchmarks for accuracy and cost.
+
+**Built with:** Python, Camoufox, Ollama, Claude API
+
+I am just getting started with open source, so more projects are coming here. Most of my other work is private because it belongs to clients. You can see examples on [my website](https://fahadthecoder.com).
 
 ## Tools I use
 
