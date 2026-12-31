@@ -2,8 +2,9 @@
 
 **I build web scrapers and data pipelines that run every day.**
 
-I am a Web Scraping and Data Pipeline Engineer from Pakistan. I take messy websites and turn them into clean data you can use: a database, an API, or a simple CSV.
+I am a Web Scraping and Data Pipeline Engineer from Pakistan, and the maker of **[Hospital Jobs API](https://hospitaljobsapi.com)**, a REST API for fresh US hospital jobs. I take messy websites and turn them into clean data you can use: a database, an API, or a simple CSV.
 
+[![Hospital Jobs API](https://img.shields.io/badge/Hospital_Jobs_API-Try_it-dc2626?style=flat-square)](https://hospitaljobsapi.com)
 [![Website](https://img.shields.io/badge/Website-fahadthecoder.com-2563eb?style=flat-square)](https://fahadthecoder.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fahad_Akram-0a66c2?style=flat-square)](https://www.linkedin.com/in/fahad-akram-9a867524a/)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire_me-14a800?style=flat-square)](https://www.upwork.com/freelancers/~01181de50d2e6fddcc)
